@@ -5,7 +5,7 @@ Inform instructors and TFs that are teaching the course [C# Web Development](htt
 Fork the [wiki repository](https://github.com/LaunchCodeEducation/csharp-web-development) and then create a PR.
 
 # General Course Information
-* Course Overview, Methodologies, and Tasks
+* [Course Overview, Methodologies, and Tasks](https://github.com/aokuonghae/csharp-web-development/wiki/Course-Overview-and-Structure)
 * Course Platforms
 * How to Work With Students
 * Grading and Student Progress
