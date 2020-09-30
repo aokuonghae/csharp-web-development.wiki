@@ -24,7 +24,7 @@ Fork the [wiki repository](https://github.com/LaunchCodeEducation/csharp-web-dev
 * Lesson 10 - Razor Views
 * Lesson 11 - Models and Model Binding
 * Lesson 12 - ViewModels, Model Validation, and Enumeration Types
-* Lesson 13 - CSS, Git Part 2
+* Lesson 13 - ???
 * Lesson 14 - Databases and SQL
 * Lesson 15 - The SQL Sequel
 * Lesson 16 - Introduction to Object-Relational Mapping
